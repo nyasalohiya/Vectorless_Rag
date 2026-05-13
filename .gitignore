@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Generated Storage Files
+VectorlessRag/storage/documents/
+VectorlessRag/storage/indexes/
+
+# IDE Files
+.vscode/
+.idea/
+.qodo/
+
+# OS Files
+.DS_Store
+Thumbs.db
