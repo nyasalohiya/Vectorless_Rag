@@ -21,7 +21,7 @@ A clean reasoning-based Vectorless RAG system built using FastAPI and Gemini.
 
 ## Backend
 - FastAPI
-- Gemini 1.5 Flash
+- Gemini 3 Flash Preview
 - PyMuPDF
 - Pydantic
 
